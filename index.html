@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FlexiWork — Tu trabajo, tu ritmo.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo-flexiwork.svg" alt="FlexiWork logo" class="logo">
+        <div>
+          <h1 class="brand-title">FlexiWork</h1>
+          <p class="brand-sub">Tu trabajo, tu ritmo.</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#puestos">Puestos</a>
+        <a href="#sobre">Sobre</a>
+        <a class="btn-primary" id="postular-btn" href="REPLACE_WITH_GOOGLE_FORM_URL" target="_blank">Postúlate ahora</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Trabaja desde donde quieras. Decide tu ritmo.</h2>
+          <p>En FlexiWork conectamos talento con empresas que buscan profesionales remotos. Ofrecemos oportunidades con horarios flexibles y pagos justos.</p>
+          <a class="btn-cta" href="REPLACE_WITH_GOOGLE_FORM_URL" target="_blank">Postúlate ahora</a>
+        </div>
+        <div class="hero-illustration" aria-hidden>
+          <!-- simple illustration -->
+          <svg width="420" height="260" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="260" rx="12" fill="#F7FAFC"/>
+            <g transform="translate(24,24)">
+              <rect x="0" y="0" width="160" height="120" rx="10" fill="#FFFFFF" stroke="#E6EEF3"/>
+              <rect x="190" y="0" width="200" height="160" rx="10" fill="#FFFFFF" stroke="#F1F5F9"/>
+              <circle cx="280" cy="90" r="26" fill="#10B981"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="puestos" class="container section card">
+      <h3>Puestos mejor pagados (ejemplos)</h3>
+      <div class="grid-3">
+        <article class="job card-sm">
+          <h4>Desarrollador Web Full Stack</h4>
+          <p>Construye aplicaciones y plataformas para clientes globales.</p>
+          <p class="salary">$25 – $60 USD / hora</p>
+        </article>
+        <article class="job card-sm">
+          <h4>Especialista en Marketing Digital</h4>
+          <p>Diseña y ejecuta campañas con enfoque en resultados y ROI.</p>
+          <p class="salary">$20 – $50 USD / hora</p>
+        </article>
+        <article class="job card-sm">
+          <h4>Asistente Virtual Ejecutivo</h4>
+          <p>Gestión de agendas, coordinación y soporte a directivos.</p>
+          <p class="salary">$15 – $35 USD / hora</p>
+        </article>
+      </div>
+      <div class="align-right">
+        <a class="btn-primary" href="REPLACE_WITH_GOOGLE_FORM_URL" target="_blank">Postúlate al puesto</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="container section">
+      <div class="card">
+        <h3>Sobre FlexiWork</h3>
+        <p>FlexiWork es una plataforma dedicada a conectar profesionales remotos con empresas que valoran la flexibilidad, la responsabilidad y el talento. Nuestro objetivo es facilitar oportunidades laborales que permitan a las personas balancear su vida personal y profesional, trabajando en proyectos interesantes y bien remunerados.</p>
+        <p class="muted">Misión: Brindar acceso a oportunidades remotas de calidad y apoyar el crecimiento profesional.</p>
+      </div>
+    </section>
+
+    <section class="container section contact card">
+      <h3>Contacto</h3>
+      <p>¿Tienes dudas? Escríbenos a <a href="mailto:contacto@flexiwork.example">contacto@flexiwork.example</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> FlexiWork — Tu trabajo, tu ritmo.</p>
+      <p class="muted">Diseñado para postularse fácilmente. Reemplaza el enlace del formulario por tu Google Form para recibir postulaciones directamente.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
